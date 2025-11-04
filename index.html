@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthyLife | Nutrition & Wellness</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">HealthyLife</a>
+            <ul class="nav__menu">
+                <li><a href="#home" class="nav__link">Home</a></li>
+                <li><a href="#meals" class="nav__link">Meals</a></li>
+                <li><a href="#about" class="nav__link">About</a></li>
+                <li><a href="#nutrition" class="nav__link">Nutrition</a></li>
+                <li><a href="#contact" class="nav__link nav__link--btn">Get Started</a></li>
+            </ul>
+            <button class="nav__toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">Transform Your Life Through <span class="highlight">Nutrition</span></h1>
+                <p class="hero__text">Discover personalized meal plans, expert nutrition advice, and delicious healthy recipes tailored to your goals.</p>
+                <div class="hero__btns">
+                    <a href="#meals" class="btn btn--primary">Explore Meals</a>
+                    <a href="#about" class="btn btn--outline">Learn More</a>
+                </div>
+                <div class="hero__stats">
+                    <div class="stat">
+                        <h3>5000+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="stat">
+                        <h3>200+</h3>
+                        <p>Meal Plans</p>
+                    </div>
+                    <div class="stat">
+                        <h3>15+</h3>
+                        <p>Expert Nutritionists</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__image">
+                <!-- <img src="data:image/jpeg;base64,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" alt="Healthy Food" class="hero__img"> -->
+                <div class="floating-card floating-card--1">
+                    <i class="fas fa-heart-pulse"></i>
+                    <h4>Healthy Living</h4>
+                </div>
+                <div class="floating-card floating-card--2">
+                    <i class="fas fa-apple-whole"></i>
+                    <h4>Fresh Ingredients</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meals Section -->
+    <section class="meals section" id="meals">
+        <div class="container">
+            <h2 class="section__title">Healthy & Delicious <span class="highlight">Meals</span></h2>
+            <p class="section__subtitle">Explore our curated selection of nutritious meal options</p>
+            
+            <div class="meals__grid">
+                <div class="meal__card">
+                    <img src="https://www.lapreferida.com/wp-content/uploads/2025/06/Protein-Power-Breakfast-Bowl.png">                   
+                    <div class="meal__content">
+                        <span class="meal__tag">Breakfast</span>
+                        <h3>Power Breakfast Bowl</h3>
+                        <p>Quinoa, eggs, avocado, and fresh vegetables</p>
+                        <div class="meal__info">
+                            <span><i class="fas fa-fire"></i> 320 kcal</span>
+                            <span><i class="fas fa-clock"></i> 15 mins</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="meal__card">
+                    <img src="https://pitapita.com/wp-content/uploads/2025/01/675a078f5343a0a1f6bf6245_Screenshot-2024-12-11-at-3.42.39%E2%80%AFPM-p-1600.jpg">
+                    <div class="meal__content">
+                        <span class="meal__tag">Lunch</span>
+                        <h3>Mediterranean Salad</h3>
+                        <p>Fresh greens, feta, olives, and grilled chicken</p>
+                        <div class="meal__info">
+                            <span><i class="fas fa-fire"></i> 380 kcal</span>
+                            <span><i class="fas fa-clock"></i> 20 mins</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="meal__card">
+                    <img src="https://media.istockphoto.com/id/1214416414/photo/barbecued-salmon-fried-potatoes-and-vegetables-on-wooden-background.jpg?s=612x612&w=0&k=20&c=Y8RYbZFcvec-FXMMuoU-qkprC3TUFNiw3Ysoe8Drn6g=">
+                    <div class="meal__content">
+                        <span class="meal__tag">Dinner</span>
+                        <h3>Grilled Salmon</h3>
+                        <p>Wild-caught salmon with roasted vegetables</p>
+                        <div class="meal__info">
+                            <span><i class="fas fa-fire"></i> 450 kcal</span>
+                            <span><i class="fas fa-clock"></i> 25 mins</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container about__container">
+            <div class="about__images">
+                <img src="https://content.jdmagicbox.com/v2/comp/bangalore/w7/080pxx80.xx80.210531084018.j8w7/catalogue/nutrition-expert-deitition-vijayanagar-bangalore-beauty-spas-zylpzjwngg.jpg">
+                <!-- <img src="https://img.freepik.com/free-photo/woman-her-kitchen-surrounded-by-fresh-ingredients-expertly-flips-vegetables-wok-delicious-stir-fry_73899-27528.jpg?semt=ais_hybrid&w=740&q=80" alt="Healthy Cooking" class="about__img-2"> -->
+            </div>
+            <div class="about__content">
+                <h2 class="section__title">Why Choose <span class="highlight">HealthyLife</span></h2>
+                <p class="about__text">We combine expert nutrition knowledge with personalized attention to help you achieve your health goals.</p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h3>Personalized Plans</h3>
+                            <p>Customized nutrition plans based on your goals</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h3>Expert Support</h3>
+                            <p>Guidance from certified nutritionists</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h3>Easy Recipes</h3>
+                            <p>Simple and delicious healthy recipes</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutrition Guide Section -->
+    <section class="nutrition section" id="nutrition">
+        <div class="container">
+            <h2 class="section__title">Nutrition <span class="highlight">Guide</span></h2>
+            <p class="section__subtitle">Essential nutrients for a balanced diet</p>
+
+            <div class="nutrition__grid">
+                <div class="nutrition__card">
+                    <img src="https://media.istockphoto.com/id/1457411409/photo/food-rich-in-healthy-proteins.jpg?s=612x612&w=0&k=20&c=VhsyYnYvYixR5XwjYilltfS2oWHse2XMVtKufq1lS_A=" alt="Proteins" class="nutrition__img">
+                    <h3>Proteins</h3>
+                    <p>Essential for muscle growth and repair</p>
+                    <ul class="nutrition__list">
+                        <li>Lean meats</li>
+                        <li>Fish</li>
+                        <li>Eggs</li>
+                        <li>Legumes</li>
+                    </ul>
+                </div>
+
+                <div class="nutrition__card">
+                    <img src="https://images.unsplash.com/photo-1597362925123-77861d3fbac7?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dmVnfGVufDB8fDB8fHww" alt="Vegetables" class="nutrition__img">
+                    <h3>Vegetables</h3>
+                    <p>Rich in vitamins and minerals</p>
+                    <ul class="nutrition__list">
+                        <li>Leafy greens</li>
+                        <li>Cruciferous vegetables</li>
+                        <li>Root vegetables</li>
+                        <li>Colorful peppers</li>
+                    </ul>
+                </div>
+
+                <div class="nutrition__card">
+                    <img src="https://img.freepik.com/free-photo/high-angle-delicious-foodstuff_23-2149235840.jpg?semt=ais_hybrid&w=740&q=80" alt="Healthy Fats" class="nutrition__img">
+                    <h3>Healthy Fats</h3>
+                    <p>Important for brain health</p>
+                    <ul class="nutrition__list">
+                        <li>Avocados</li>
+                        <li>Nuts</li>
+                        <li>Olive oil</li>
+                        <li>Fatty fish</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <h2 class="section__title">Start Your Journey <span class="highlight">Today</span></h2>
+            <p class="section__subtitle">Get personalized nutrition guidance</p>
+
+            <form class="contact__form">
+                <div class="form__group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form__group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form__group">
+                    <select required>
+                        <option value="">Select Your Goal</option>
+                        <option value="weight-loss">Weight Loss</option>
+                        <option value="muscle-gain">Muscle Gain</option>
+                        <option value="healthy-living">Healthy Living</option>
+                    </select>
+                </div>
+                <div class="form__group">
+                    <textarea placeholder="Message (Optional)" rows="5"></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary">Get Started</button>
+            </form>
+        </div>
+    </section>
+
+    <script>
+        // Mobile Menu Toggle
+        const navToggle = document.querySelector('.nav__toggle');
+        const navMenu = document.querySelector('.nav__menu');
+
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('show-menu');
+            navToggle.classList.toggle('active');
+        });
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Scroll Reveal Animation
+        window.addEventListener('scroll', reveal);
+
+        function reveal() {
+            const reveals = document.querySelectorAll('.section');
+
+            reveals.forEach(section => {
+                const windowHeight = window.innerHeight;
+                const revealTop = section.getBoundingClientRect().top;
+                const revealPoint = 150;
+
+                if (revealTop < windowHeight - revealPoint) {
+                    section.classList.add('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
